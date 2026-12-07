@@ -85779,8 +85779,9 @@ GameObject:
   m_Component:
   - component: {fileID: 1841009850}
   - component: {fileID: 1841009851}
+  - component: {fileID: 1841009852}
   m_Layer: 5
-  m_Name: BasePanel
+  m_Name: BeginPanel
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -85819,6 +85820,23 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1841009849}
   m_CullTransparentMesh: 1
+--- !u!114 &1841009852
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1841009849}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: acf0fd40826ed42439c49503a5e83ee9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BeginPanel
+  isShow: 0
+  btnStart: {fileID: 55573897}
+  btnSetting: {fileID: 365440993}
+  btnAbout: {fileID: 125873289}
+  btnQuit: {fileID: 1080126427}
 --- !u!4 &1841020570 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 400000, guid: 7d3faebd79b2d5644ad82c8538f0ae37, type: 3}
