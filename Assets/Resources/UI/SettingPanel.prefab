@@ -1481,6 +1481,7 @@ GameObject:
   - component: {fileID: 6470963383313289091}
   - component: {fileID: 3496069665518746865}
   - component: {fileID: 5326451326667397931}
+  - component: {fileID: 8665834732084843018}
   m_Layer: 5
   m_Name: SettingPanel
   m_TagString: Untagged
@@ -1552,6 +1553,24 @@ MonoBehaviour:
   m_FillOrigin: 0
   m_UseSpriteMesh: 0
   m_PixelsPerUnitMultiplier: 1
+--- !u!114 &8665834732084843018
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7838658920003286601}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 30e5f63658ccce942b9f37474bd8d87c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SettingPanel
+  isShow: 0
+  btnClose: {fileID: 2995152543726514001}
+  togMusic: {fileID: 2148196798168182816}
+  togSound: {fileID: 6807809780785759058}
+  slideMusic: {fileID: 220402116358903256}
+  sliderSound: {fileID: 3794761140949221930}
 --- !u!1 &8727512984267023756
 GameObject:
   m_ObjectHideFlags: 0

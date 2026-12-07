@@ -22,6 +22,7 @@ public class BeginPanel : BasePanel
         btnSetting.onClick.AddListener(() =>
         {
             //显示设置界面
+            UIManger.Instance.ShowPanel<SettingPanel>();
         });
 
         btnAbout.onClick.AddListener(() =>
