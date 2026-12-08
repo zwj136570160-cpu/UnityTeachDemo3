@@ -16,7 +16,14 @@ public class BeginPanel : BasePanel
     {
         btnStart.onClick.AddListener(() =>
         {
-            //隐藏自己 显示选角面板
+            //播放摄像机左转动画 然后再显示选角面板
+            Camera.main.GetComponent<CameraAnimator>().TurnLeft(() =>
+            {
+                print("显示选角面板");
+            });
+
+            //隐藏开始界面
+            UIManger.Instance.HidePanel<BeginPanel>();
         });
 
         btnSetting.onClick.AddListener(() =>
