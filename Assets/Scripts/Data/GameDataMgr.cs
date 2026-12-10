@@ -8,7 +8,12 @@ public class GameDataMgr
 {
     private static GameDataMgr instance = new GameDataMgr();
     public static GameDataMgr Instance => instance; 
+
+    //所有角色数据
     public List<RoleInfo> roleInfoList = new List<RoleInfo>();
+
+    //记录选择的角色数据 用于后续在游戏场景中创建
+    public RoleInfo nowSelRole;
 
     //音效数据
     public MusicData musicData;
