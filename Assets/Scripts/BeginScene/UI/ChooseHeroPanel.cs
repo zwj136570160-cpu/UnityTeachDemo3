@@ -78,12 +78,12 @@ public class ChooseHeroPanel : BasePanel
                 UpdateLockBtn();
 
                 //提示面板 显示购买成功
-                print("购买成功");
+                UIManger.Instance.ShowPanel<TipPanel>().ChangeInfo("购买成功");
             }
             else
             {
                 //提示面板 显示游戏币不足
-                print("游戏币不足");
+                UIManger.Instance.ShowPanel<TipPanel>().ChangeInfo("金钱不足");
             }
         });
 
