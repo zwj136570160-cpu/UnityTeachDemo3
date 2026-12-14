@@ -1280,7 +1280,7 @@ GameObject:
   - component: {fileID: 132564641133024996}
   - component: {fileID: 3321794446165819504}
   m_Layer: 5
-  m_Name: imgTitle (1)
+  m_Name: imgNameBK
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0

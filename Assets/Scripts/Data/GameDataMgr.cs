@@ -15,11 +15,15 @@ public class GameDataMgr
     //记录选择的角色数据 用于后续在游戏场景中创建
     public RoleInfo nowSelRole;
 
+    //场景数据
+    public List<SceneInfo> sceneInfoList;
+
     //音效数据
     public MusicData musicData;
 
     //玩家数据
     public PlayerData playerData;
+
 
     private GameDataMgr()
     {
@@ -29,6 +33,8 @@ public class GameDataMgr
         playerData = JsonMgr.Instance.LoadData<PlayerData>("PlayerData");
         //读取角色数据
         roleInfoList = JsonMgr.Instance.LoadData<List<RoleInfo>>("RoleInfo");
+        //读取场景数据
+        sceneInfoList = JsonMgr.Instance.LoadData<List<SceneInfo>>("SceneInfo");
     }
 
     /// <summary>

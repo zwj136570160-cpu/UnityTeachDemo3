@@ -94,6 +94,7 @@ public class ChooseHeroPanel : BasePanel
 
             //隐藏自己 显示场景选择界面
             UIManger.Instance.HidePanel<ChooseHeroPanel>();
+            UIManger.Instance.ShowPanel<ChooseScenePanel>();
         });
 
         btnBack.onClick.AddListener(() =>
