@@ -114,7 +114,7 @@ public class ChooseHeroPanel : BasePanel
     }
 
     /// <summary>
-    /// 更新场景上要显示的模型
+    /// 更新场景上要显示的模型和玩家名字
     /// </summary>
     private void ChangeHero()
     {
@@ -128,6 +128,8 @@ public class ChooseHeroPanel : BasePanel
         nowRoleData = GameDataMgr.Instance.roleInfoList[nowIndex];
         //实例化对象 并且记录下来 方便下次切换时 删除
         heroObj =  Instantiate(Resources.Load<GameObject>(nowRoleData.res), heroPos.position, heroPos.rotation);
+        //更新玩家名字
+        txtName.text = nowRoleData.tips;
 
         //根据解锁相关数据 决定是否显示解锁按钮
         UpdateLockBtn();
